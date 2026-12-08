@@ -1,0 +1,269 @@
+{
+  "coins": [
+    {
+      "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+      "chain": "base",
+      "change_24h_pct": -2.13,
+      "criteria": {
+        "daily_zero": false,
+        "divergence": true,
+        "oversold": false,
+        "red_day": true,
+        "weekly_zero": true
+      },
+      "daily": {
+        "d": 72.78,
+        "k": 87.55
+      },
+      "divergence": {
+        "flag": "confirmed",
+        "gap": 56.29
+      },
+      "name": "Virtuals Protocol",
+      "price": 0.3543,
+      "rating": "Lean Buy",
+      "score": 3,
+      "symbol": "VIRTUAL",
+      "tier": "minor",
+      "weekly": {
+        "d": 0.0,
+        "k": 0.0,
+        "last_closed_d": 1.3,
+        "last_closed_k": 0.0
+      },
+      "daily_pinned": false,
+      "weekly_pinned": true
+    },
+    {
+      "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+      "chain": "base",
+      "change_24h_pct": -0.68,
+      "criteria": {
+        "daily_zero": false,
+        "divergence": true,
+        "oversold": false,
+        "red_day": true,
+        "weekly_zero": false
+      },
+      "daily": {
+        "d": 74.19,
+        "k": 82.54
+      },
+      "divergence": {
+        "flag": "confirmed",
+        "gap": 47.33
+      },
+      "name": "Morpho",
+      "price": 1.5659,
+      "rating": "Hold",
+      "score": 2,
+      "symbol": "MORPHO",
+      "tier": "none",
+      "weekly": {
+        "d": 0.6,
+        "k": 0.99,
+        "last_closed_d": 3.65,
+        "last_closed_k": 0.8
+      },
+      "daily_pinned": false,
+      "weekly_pinned": false
+    },
+    {
+      "address": "So11111111111111111111111111111111111111112",
+      "chain": "solana",
+      "change_24h_pct": 1.84,
+      "criteria": {
+        "daily_zero": false,
+        "divergence": false,
+        "oversold": false,
+        "red_day": false,
+        "weekly_zero": false
+      },
+      "daily": {
+        "d": 94.2,
+        "k": 100.0
+      },
+      "divergence": {
+        "flag": "none",
+        "gap": 0
+      },
+      "name": "Solana",
+      "price": 71.35,
+      "rating": "No Signal",
+      "score": 0,
+      "symbol": "SOL",
+      "tier": "none",
+      "weekly": {
+        "d": 58.44,
+        "k": 62.1,
+        "last_closed_d": 51.9,
+        "last_closed_k": 55.02
+      },
+      "daily_pinned": false,
+      "weekly_pinned": false
+    },
+    {
+      "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "chain": "solana",
+      "change_24h_pct": -4.92,
+      "criteria": {
+        "daily_zero": false,
+        "divergence": false,
+        "oversold": true,
+        "red_day": true,
+        "weekly_zero": false
+      },
+      "daily": {
+        "d": 18.9,
+        "k": 12.44
+      },
+      "divergence": {
+        "flag": "none",
+        "gap": 0
+      },
+      "name": "Ansem",
+      "price": 0.01621,
+      "rating": "Hold",
+      "score": 2,
+      "symbol": "ANSEM",
+      "tier": "none",
+      "weekly": null,
+      "daily_pinned": false,
+      "weekly_pinned": false
+    },
+    {
+      "symbol": "ZEC",
+      "name": "OmniBridge Bridged Zcash (Solana)",
+      "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "chain": "solana",
+      "price": 809.2175,
+      "change_24h_pct": -1.89,
+      "daily": {
+        "k": 65.77,
+        "d": 75.58
+      },
+      "weekly": {
+        "k": 5.81,
+        "d": 2.99,
+        "last_closed_k": 3.15,
+        "last_closed_d": 5.02
+      },
+      "criteria": {
+        "oversold": false,
+        "weekly_zero": false,
+        "daily_zero": false,
+        "red_day": true,
+        "divergence": false
+      },
+      "score": 1,
+      "rating": "Watch",
+      "tier": "none",
+      "divergence": {
+        "flag": "none",
+        "gap": 0
+      },
+      "daily_pinned": false,
+      "weekly_pinned": false
+    },
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "address": "0x0000000000000000000000000000000000000000",
+      "chain": "bitcoin",
+      "price": 46198.3711,
+      "change_24h_pct": 6.25,
+      "daily": {
+        "k": 41.96,
+        "d": 21.85
+      },
+      "weekly": {
+        "k": 3.69,
+        "d": 1.23,
+        "last_closed_k": 0.0,
+        "last_closed_d": 5.09
+      },
+      "criteria": {
+        "oversold": false,
+        "weekly_zero": false,
+        "daily_zero": false,
+        "red_day": false,
+        "divergence": false
+      },
+      "score": 0,
+      "rating": "No Signal",
+      "tier": "none",
+      "divergence": {
+        "flag": "none",
+        "gap": 0
+      },
+      "daily_pinned": false,
+      "weekly_pinned": false
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "address": "0x0000000000000000000000000000000000000000",
+      "chain": "ethereum",
+      "price": 1433.0808,
+      "change_24h_pct": 6.08,
+      "daily": {
+        "k": 58.03,
+        "d": 36.5
+      },
+      "weekly": {
+        "k": 3.79,
+        "d": 1.26,
+        "last_closed_k": 0.0,
+        "last_closed_d": 3.02
+      },
+      "criteria": {
+        "oversold": false,
+        "weekly_zero": false,
+        "daily_zero": false,
+        "red_day": false,
+        "divergence": false
+      },
+      "score": 0,
+      "rating": "No Signal",
+      "tier": "none",
+      "divergence": {
+        "flag": "none",
+        "gap": 0
+      },
+      "daily_pinned": false,
+      "weekly_pinned": false
+    }
+  ],
+  "generated_at": "2026-12-02T10:30:00Z",
+  "log": [
+    {
+      "event": "score_change",
+      "from": 2,
+      "snapshot": {
+        "daily_d": 72.78,
+        "daily_k": 87.55,
+        "price": 0.3543,
+        "weekly_d": 0.0,
+        "weekly_k": 0.0
+      },
+      "symbol": "VIRTUAL",
+      "timestamp": "2026-12-02T10:15:00Z",
+      "to": 3
+    },
+    {
+      "event": "tier_change",
+      "from": "none",
+      "snapshot": {
+        "daily_d": 73.04,
+        "daily_k": 88.12,
+        "price": 0.3589,
+        "weekly_d": 0.0,
+        "weekly_k": 0.0
+      },
+      "symbol": "VIRTUAL",
+      "timestamp": "2026-12-02T08:00:00Z",
+      "to": "minor"
+    }
+  ],
+  "source": "CoinGecko API"
+}
