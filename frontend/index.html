@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Long Tail Screener</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="title-group">
+        <h1>Long Tail Screener</h1>
+        <p class="attribution">Data: CoinGecko API</p>
+      </div>
+      <div class="header-meta">
+        <span id="updated-at" class="meta-pill">Loading...</span>
+        <span id="coin-count" class="meta-pill">0 coins</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="filters" aria-label="Screener filters">
+        <div class="chip-row" role="group" aria-label="Filter coins">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="score3" aria-pressed="false">3/5+</button>
+          <button type="button" class="chip" data-filter="oversold" aria-pressed="false">Oversold</button>
+          <button type="button" class="chip" data-filter="weekly_zero" aria-pressed="false">Weekly zero</button>
+          <button type="button" class="chip" data-filter="divergence" aria-pressed="false">Divergence</button>
+        </div>
+      </section>
+
+      <section class="table-section" aria-label="Coin screener table">
+        <div class="table-wrap">
+          <table class="screener-table">
+            <thead>
+              <tr>
+                <th scope="col">Coin</th>
+                <th scope="col" class="num">Price</th>
+                <th scope="col" class="num">24h %</th>
+                <th scope="col" class="num">Daily %K/%D</th>
+                <th scope="col" class="num">Weekly %K/%D</th>
+                <th scope="col">Score</th>
+                <th scope="col">Tier</th>
+                <th scope="col">Divergence</th>
+              </tr>
+            </thead>
+            <tbody id="screener-body">
+              <tr>
+                <td colspan="8" class="empty-state">Loading screener data...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="detail-panel" class="detail-panel hidden" aria-live="polite">
+        <div class="detail-header">
+          <div class="detail-title-wrap">
+            <div class="detail-symbol-row">
+              <h2 id="detail-symbol"></h2>
+              <span id="detail-chain" class="chain-badge"></span>
+              <span id="detail-score-pill" class="score-pill"></span>
+            </div>
+            <p id="detail-subtitle" class="detail-subtitle"></p>
+          </div>
+          <button type="button" id="detail-close" class="detail-close" aria-label="Close detail panel">&times;</button>
+        </div>
+
+        <div id="detail-metrics" class="detail-metrics"></div>
+
+        <div class="criteria-block">
+          <h3>Signal Criteria (5/5)</h3>
+          <ul id="detail-criteria" class="criteria-grid"></ul>
+        </div>
+      </section>
+
+      <section class="log-section" aria-label="Decision log">
+        <div class="section-header">
+          <h2>Decision log</h2>
+          <span id="log-count" class="section-meta">0 events</span>
+        </div>
+        <div id="decision-log" class="log-list">
+          <p class="empty-state">Loading decision log...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
