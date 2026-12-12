@@ -1,6 +1,6 @@
 # Long Tail Screener
 
-**Long Tail Screener** is a Stoch RSI trading screener for Solana tokens, running on live CoinGecko data. It screens a 17-coin universe — mostly Solana long-tail tokens, plus ZEC, BTC, ETH, and VIRTUAL (Base) — and for each coin shows:
+**Long Tail Screener** is a Stoch RSI trading screener for Solana tokens, running on live CoinGecko data. It screens a 19-coin universe — mostly Solana long-tail tokens, plus ZEC, BTC, ETH, and VIRTUAL (Base) — and for each coin shows:
 
 - **Daily & weekly Stochastic RSI (`%K / %D`)**, computed locally from price history (never read off charts), with the current partial candle as the headline value and last-closed weekly values alongside
 - **5-criteria scorecard** (see below), a **score / rating**, and a **signal tier**
@@ -41,7 +41,7 @@ Built during the hackathon (Dec 1–15, 2026) for the **Long Tail — CoinGecko 
 
 5. Open `http://localhost:8123` in your browser. The FastAPI backend serves both the API and the static vanilla frontend — no frontend build step is required.
 
-The first load builds the screener live from CoinGecko, which can take a little while for all 17 coins; results are then cached in memory for 10 minutes, with a background refresh after that.
+The first load builds the screener live from CoinGecko, which can take a little while for all 19 coins; results are then cached in memory for 10 minutes, with a background refresh after that.
 
 ### API Endpoints
 
@@ -89,7 +89,7 @@ A **📌 pinned** marker means `%K` and `%D` are both `0.00` on that timeframe �
 
 - **Engine ported from the production scan system** — the verified Stochastic RSI functions behind the owner's live Diamond-callout scans were ported verbatim into `engine/stoch_engine.py` (with a ground-truth test in `engine/test_ground_truth.py`); the backend imports them and never re-implements the math. The scoring methodology itself pre-dates the hackathon; productizing it as a public, judge-runnable app is the hackathon work.
 - **Live CoinGecko Pro wiring** — `backend/engine_service.py` points the ported engine at the Pro API (contract-address routing, coin-ID fallback, retries on rate limits), with a 10-minute in-memory cache and the mock fallback described above.
-- **17-coin universe** — the Solana long-tail watchlist plus ZEC, BTC, and ETH, each routed by its contract/mint address or coin ID.
+- **19-coin universe** — the Solana long-tail watchlist plus ZEC, BTC, and ETH, each routed by its contract/mint address or coin ID.
 - **Scorecard, ratings, and tiers** — the 5-criteria scorecard, 📌 pinned markers, and divergence flags computed per coin on every build.
 - **Decision log** — score/tier changes recorded and served at `/api/log` (from `data/decision_log.json` when present; the sample log in `data/mock.json` otherwise).
 - **Coin detail view** — a vanilla HTML/CSS/JS frontend (no build step) with the screener table, filters, a per-coin detail panel (price, 24h change, daily/weekly %K/%D including last-closed weekly values, criteria checklist, divergence), and the decision log.
