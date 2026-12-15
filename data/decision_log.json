@@ -1,0 +1,19 @@
+[
+  {"event": "callout_posted", "symbol": "MET", "timestamp": "2026-11-29T22:00:00Z", "from": "score", "to": "5/5 Strong Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "VIRTUAL", "timestamp": "2026-11-29T22:05:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "BP", "timestamp": "2026-11-30T22:00:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "BTC", "timestamp": "2026-12-05T09:17:00Z", "from": "score", "to": "4/5 Buy", "snapshot": {"price": 44347.32, "daily_k": 2.42, "daily_d": 31.60, "weekly_k": 0.0, "weekly_d": 4.99}},
+  {"event": "callout_posted", "symbol": "VIRTUAL", "timestamp": "2026-12-06T00:00:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"weekly_k": 0.0, "weekly_d": 0.0}},
+  {"event": "callout_posted", "symbol": "ANSEM", "timestamp": "2026-12-06T00:01:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "MIHAO", "timestamp": "2026-12-06T00:06:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "ETH", "timestamp": "2026-12-06T00:07:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {}},
+  {"event": "callout_posted", "symbol": "VIRTUAL", "timestamp": "2026-12-06T22:44:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.2704, "weekly_k": 0.0, "weekly_d": 0.0}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-06T22:45:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01916, "weekly_k": 0.0, "weekly_d": 12.99}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-07T22:13:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01884, "daily_k": 16.66, "daily_d": 16.88, "weekly_k": 0.0, "weekly_d": 3.99}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-11T00:31:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.018336, "daily_k": 23.99, "daily_d": 20.85, "weekly_k": 0.0, "weekly_d": 3.99}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-11T23:01:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01841, "daily_k": 23.10, "daily_d": 23.28, "weekly_k": 0.0, "weekly_d": 3.99}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-12T22:55:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01828, "daily_k": 20.49, "daily_d": 23.49, "weekly_k": 0.0, "weekly_d": 3.99}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-13T22:16:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01822, "daily_k": 22.58, "daily_d": 23.13, "weekly_k": 0.0, "weekly_d": 3.99}},
+  {"event": "callout_posted", "symbol": "JTO", "timestamp": "2026-12-14T23:06:00Z", "from": "score", "to": "4/5 Buy", "snapshot": {"price": 0.15032, "daily_k": 12.52, "daily_d": 13.91, "weekly_k": 0.0, "weekly_d": 0.19}},
+  {"event": "callout_posted", "symbol": "KMNO", "timestamp": "2026-12-14T23:07:00Z", "from": "score", "to": "3/5 Lean Buy", "snapshot": {"price": 0.01783, "daily_k": 15.02, "daily_d": 19.03, "weekly_k": 0.0, "weekly_d": 0.0}}
+]
