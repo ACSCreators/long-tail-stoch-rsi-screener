@@ -221,5 +221,33 @@
    "weekly_k": 0.0,
    "weekly_d": 0.0
   }
+ },
+ {
+  "event": "callout_posted",
+  "symbol": "KMNO",
+  "timestamp": "2026-12-16T22:21:00Z",
+  "from": "score",
+  "to": "3/5 Lean Buy",
+  "snapshot": {
+   "price": 0.01693,
+   "daily_k": 6.77,
+   "daily_d": 11.21,
+   "weekly_k": 0.0,
+   "weekly_d": 0.0
+  }
+ },
+ {
+  "event": "callout_posted",
+  "symbol": "JTO",
+  "timestamp": "2026-12-16T22:21:00Z",
+  "from": "score",
+  "to": "3/5 Lean Buy",
+  "snapshot": {
+   "price": 0.14723,
+   "daily_k": 7.97,
+   "daily_d": 10.98,
+   "weekly_k": 0.0,
+   "weekly_d": 0.19
+  }
  }
 ]
